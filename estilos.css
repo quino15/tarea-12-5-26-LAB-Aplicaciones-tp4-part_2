@@ -1,0 +1,82 @@
+/* Importación o declaración de la fuente */
+.supermercado-one-regular {
+  font-family: "Supermercado One", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+/* Estilo para el título principal con ID */
+#titulo {
+    color: #ffcc00;           /* Amarillo */
+    text-align: center;
+    font-size: 30px;
+    font-family: "Supermercado One", sans-serif;
+    background-color: #4a0e4e; /* Violeta oscuro de fondo */
+    padding: 15px;
+}
+
+/* Estilo para los párrafos con clase 'description' */
+.description {
+    color: #4a0e4e;           /* Violeta oscuro para texto */
+    font-family: "Supermercado One", sans-serif;
+    background-color: #ffeb3b; /* Amarillo más suave para fondo */
+    padding: 10px;
+    margin-bottom: 15px;
+    border-left: 4px solid #4a0e4e; /* Borde violeta oscuro */
+}
+
+/* Estilo para subtítulos con clase 'subtítulo' */
+.subtitulo {
+    font-size: 24px;
+    font-weight: bold;
+    text-align: left;
+    font-family: "Supermercado One", sans-serif;
+    color: #ffcc00;           /* Amarillo */
+    background-color: #4a0e4e; /* Violeta oscuro */
+    padding: 8px;
+}
+
+/* Estilo para la lista */
+ul {
+    border: 2px solid #4a0e4e;  /* Borde violeta oscuro */
+    margin: 20px;
+    background-color: #ffeb3b;  /* Fondo amarillo */
+    padding: 10px;
+    font-family: "Supermercado One", sans-serif;
+    color: #4a0e4e;             /* Texto violeta oscuro */
+}
+
+/* Estilo para los ítems de la lista (opcional, mejora contraste) */
+li {
+    color: #4a0e4e;
+}
+
+/* Estilo para los enlaces dentro de la lista */
+li a {
+    color: #4a0e4e;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+li a:hover {
+    color: #ffcc00;
+    background-color: #4a0e4e;
+    padding: 2px 5px;
+}
+
+/* Estilo para la firma */
+.firma {
+    text-align: right;
+    font-style: italic;
+    font-size: 14px;
+    font-family: "Supermercado One", sans-serif;
+    color: #ffcc00;           /* Amarillo */
+    background-color: #4a0e4e; /* Violeta oscuro */
+    padding: 10px;
+    margin-top: 20px;
+}
+.imagen-ejemplo {
+    display: flex;    
+    justify-content : center;
+    margin: 20px 0;
+}
